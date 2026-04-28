@@ -1,4 +1,4 @@
-package com.ravik.myapplication.domain.Model
+package com.ravik.myapplication.domain.model
 
 data class Employee(
     val id: Int,

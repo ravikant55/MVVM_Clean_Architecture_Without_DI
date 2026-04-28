@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "My Application"
+rootProject.name = "MVVM_Clean_Architecture_Without_DI_local_data_set"
 include(":app")
  

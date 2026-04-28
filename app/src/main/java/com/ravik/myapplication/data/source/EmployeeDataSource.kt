@@ -1,6 +1,6 @@
 package com.ravik.myapplication.data.source
 
-import com.ravik.myapplication.domain.Model.Employee
+import com.ravik.myapplication.domain.model.Employee
 
 class EmployeeDataSource {
 

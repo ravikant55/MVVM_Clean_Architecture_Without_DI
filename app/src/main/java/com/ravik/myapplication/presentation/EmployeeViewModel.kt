@@ -2,7 +2,7 @@ package com.ravik.myapplication.presentation
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.ravik.myapplication.domain.Model.Employee
+import com.ravik.myapplication.domain.model.Employee
 import com.ravik.myapplication.domain.usecase.GetEmployeesUseCase
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

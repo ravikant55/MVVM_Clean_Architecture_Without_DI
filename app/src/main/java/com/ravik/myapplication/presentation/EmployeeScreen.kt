@@ -7,7 +7,7 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import com.ravik.myapplication.domain.Model.Employee
+import com.ravik.myapplication.domain.model.Employee
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
